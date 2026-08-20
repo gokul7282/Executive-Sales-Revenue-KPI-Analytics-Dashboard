@@ -41,7 +41,7 @@ The analysis brings together:
 
 ## 🔄 Project Workflow
 
-```text
+
 Raw Sales Data
 ↓
 Data Cleaning & Preparation
